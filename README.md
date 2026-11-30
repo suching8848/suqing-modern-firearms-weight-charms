@@ -4,6 +4,8 @@
 
 ## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
 
+已发布 1.2.2-rc.1+sq-ground.1。从 Steam 下载的 23 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [核验记录](publishing/verification-20261130.json)
+
 修复装有减重挂件的枪械在丢到地面或重新加载区块后恢复原重量的问题。 B42.22.2 单人离线已核对，游戏内待验收。
 
 ## 42.22.2 离线适配候选

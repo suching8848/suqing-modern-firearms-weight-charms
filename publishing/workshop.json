@@ -1,21 +1,51 @@
 {
   "title": "蘇清的现代枪械减重挂件模组 | SuQing's Firearm Weight Charms",
   "mod_id": "Codex_PetGunWeightKits_4221",
-  "version": "1.2.2-rc.1",
+  "version": "1.2.2-rc.1+sq-ground.1",
   "appid": 108600,
   "publishedfileid": "3824003141",
   "visibility": "public",
   "tags": [
-    "Build 42",
     "Balance",
+    "Build 42",
     "Items",
-    "Weapons",
-    "QoL"
+    "QOL",
+    "Weapons"
   ],
   "required_workshop_items": [
     "3633421539"
   ],
   "github": "https://github.com/suching8848/suqing-modern-firearms-weight-charms",
-  "content_tree_sha256": "3835a90674a2e0555010eafd669864144ab258dc2508d0f1148f572d52827e78",
-  "verified_at": "2026-11-12T16:19:41.910933+08:00"
+  "content_tree_sha256": "ddabfbf4ce1f8cd188adfef5a71304cab174f20a752ade7971b7f81fa496a748",
+  "verified_at": "2026-11-30T11:20:20+08:00",
+  "previous_publication_summary": {
+    "version": "1.2.2-rc.1",
+    "content_tree_sha256": "3835a90674a2e0555010eafd669864144ab258dc2508d0f1148f572d52827e78",
+    "manifest": "3532796530973240868",
+    "record_commit": "6ed338eb4fc2fc55788e7f78371d5d5ee86cb15d",
+    "record_file": "publishing/workshop.json"
+  },
+  "state": "uploaded_verified_public",
+  "upload_acknowledged": true,
+  "native_readback_verified": true,
+  "public_api_readback_verified": true,
+  "public": true,
+  "visibility_value": 0,
+  "recorded_at_bjt": "2026-11-30T11:20:20+08:00",
+  "actual_workshop_children": [
+    "3633421539"
+  ],
+  "actual_preview_bytes": 717767,
+  "verification_scope": "Uncached SteamUGC readback, public API and SHA-256 for every independently downloaded SteamCMD file.",
+  "uploaded_verified_public": true,
+  "mod_versions": {
+    "Codex_PetGunWeightKits_4221": "1.2.2-rc.1+sq-ground.1"
+  },
+  "content_bytes": 2926208,
+  "content_file_count": 23,
+  "workshop_manifest": "5701257771395676108",
+  "source_git_commit": "6b5cb8ac2bdc537b16327995a09e5f5a5aa8779d",
+  "verified_at_bjt": "2026-11-30T11:20:20+08:00",
+  "workshop_updated_at_bjt": "2026-11-30T11:20:19+08:00",
+  "native_verification": "publishing/verification-20261130.json"
 }

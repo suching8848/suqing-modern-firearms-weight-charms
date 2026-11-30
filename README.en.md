@@ -4,6 +4,8 @@
 
 ## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
 
+Public release 1.2.2-rc.1+sq-ground.1. All 23 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [Verification](publishing/verification-20261130.json)
+
 Restores the installed weight charm on a firearm when dropped or reloaded on the ground. Checked offline on B42.22.2. In-game acceptance is pending.
 
 ## 42.22.2 offline compatibility candidate
