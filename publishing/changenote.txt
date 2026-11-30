@@ -1,2 +1,6 @@
-1.2.2-rc.1 · 适配 B42.22.2 单人并保留 B42.21。原生离线回归通过，B42.22.2 游戏内验收待完成。
-1.2.2-rc.1 · B42.22.2 single-player compatibility with continued B42.21 support. Native offline regression passed; B42.22.2 gameplay testing is pending.
+1.2.2-rc.1+sq-ground.1 · 2026-11-30
+修复装有减重挂件的枪械在丢到地面或重新加载区块后恢复原重量的问题。
+已完成离线核验，游戏内验收按各功能记录。
+
+Restores the installed weight charm on a firearm when dropped or reloaded on the ground.
+Checked offline. See the module guides for gameplay verification.

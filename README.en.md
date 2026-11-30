@@ -1,5 +1,11 @@
 # 蘇清的现代枪械减重挂件模组 | SuQing's Firearm Weight Charms Mod
 
+[简体中文](README.md) · [English](README.en.md)
+
+## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
+
+Restores the installed weight charm on a firearm when dropped or reloaded on the ground. Checked offline on B42.22.2. In-game acceptance is pending.
+
 ## 42.22.2 offline compatibility candidate
 
 `1.2.2-rc.1` is a local candidate for B42.21–42.22 single-player. Preserves the four charm and material IDs, legacy Sling migration, and Misc-slot exclusivity. In-game testing on 42.22.2 is pending. The release notes below cover the published version.

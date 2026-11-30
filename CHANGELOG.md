@@ -1,5 +1,11 @@
 # 更新记录 | Changelog
 
+## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
+
+修复装有减重挂件的枪械在丢到地面或重新加载区块后恢复原重量的问题。
+
+Restores the installed weight charm on a firearm when dropped or reloaded on the ground.
+
 ## 2026-11-01 文案更新 / Documentation update
 
 - 增加双语标题、完整英文使用文档和双语工坊说明；加入作者当前单人合集及完整有序启用列表。

@@ -1,6 +1,6 @@
 [h2]中文[/h2]
 [b]男人的梦想就是带一把步枪和一把反器材大狙，但是好重，所以做了这个模组。适合喜欢收集、囤积物资和多带枪械的玩家，会明显影响真实性与负重平衡。[/b]
-适用 B42.21–42.22 单人，版本 1.2.2-rc.1。B42.22.2 原生装卸和旧挂件读回已离线通过，游戏内待验收。需要另订阅并启用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539]ModernFirearmsSystem（MFS）[/url]，让本模组在MFS之后加载。不需要补丁合集或独立库存优化补丁。
+适用 B42.21–42.22 单人，版本 1.2.2-rc.1+sq-ground.1。B42.22.2 原生装卸和旧挂件读回已离线通过，游戏内待验收。需要另订阅并启用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539]ModernFirearmsSystem（MFS）[/url]，让本模组在MFS之后加载。不需要补丁合集或独立库存优化补丁。
 [h3]两种挂件[/h3]
 [list]
 [*]轻型：最多减重1.5，挂件自重0.1。
@@ -17,7 +17,7 @@ Mod ID：Codex_PetGunWeightKits_4221
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823981387]作者单人档模组合集[/url]：供参考与订阅；合集不自动包含独立本地补丁，也不代表加载顺序。
 [h2]English[/h2]
 [b]Want to carry a rifle and a large sniper rifle, but find them too heavy? Attach a reusable weight-reduction charm. Made for collectors, stockpilers and players carrying several guns; it substantially changes realism and carry-weight balance.[/b]
-For B42.21–42.22 single-player, version 1.2.2-rc.1. Native equip and legacy charm readback passed offline on B42.22.2; gameplay testing is pending. Subscribe to and enable [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539]ModernFirearmsSystem (MFS)[/url] separately, then load this add-on after it. Neither the patch collection nor a separate inventory optimization patch is required.
+For B42.21–42.22 single-player, version 1.2.2-rc.1+sq-ground.1. Native equip and legacy charm readback passed offline on B42.22.2; gameplay testing is pending. Subscribe to and enable [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539]ModernFirearmsSystem (MFS)[/url] separately, then load this add-on after it. Neither the patch collection nor a separate inventory optimization patch is required.
 [h3]Two charms[/h3]
 [list]
 [*]Light: up to 1.5 weight reduction; charm weight 0.1.
@@ -32,3 +32,6 @@ The author reports normal play with their full B42.21 single-player setup. This 
 Mod ID: Codex_PetGunWeightKits_4221
 [url=https://github.com/suching8848/suqing-modern-firearms-weight-charms]GitHub: full instructions and current single-player list[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823981387]The author's single-player mod collection[/url]: reference and subscriptions; separately installed local patches and enabled order are not supplied by the collection.
+
+修复装有减重挂件的枪械在丢到地面或重新加载区块后恢复原重量的问题。
+Restores the installed weight charm on a firearm when dropped or reloaded on the ground.

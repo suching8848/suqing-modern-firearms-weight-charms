@@ -99,6 +99,19 @@ local function onEquip(character, item)
     C.ScanPlayerCached(character)
 end
 
+local function restoreDroppedWeapon(object)
+    if not object or not instanceof(object, "IsoWorldInventoryObject") then return end
+    local weapon = object:getItem()
+    if C.GetWeaponKit(weapon) then C.NormalizeWeapon(weapon) end
+end
+
+local function onLoadGridsquare(square)
+    local worldObjects = square:getWorldObjects()
+    for index = 0, worldObjects:size() - 1 do
+        restoreDroppedWeapon(worldObjects:get(index))
+    end
+end
+
 local function onInventoryContainers(page, stage)
     if not page or (stage ~= "buttonsAdded" and stage ~= "end") then return end
     local now = getTimestampMs()
@@ -158,6 +171,8 @@ Events.OnGameStart.Add(onGameStart)
 Events.OnCreatePlayer.Add(onCreatePlayer)
 Events.OnEquipPrimary.Add(onEquip)
 Events.OnEquipSecondary.Add(onEquip)
+Events.OnObjectAdded.Add(restoreDroppedWeapon)
+Events.LoadGridsquare.Add(onLoadGridsquare)
 Events.OnRefreshInventoryWindowContainers.Add(onInventoryContainers)
 Events.OnContainerUpdate.Add(onContainerUpdate)
 Events.OnPlayerUpdate.Add(onPlayerUpdate)
