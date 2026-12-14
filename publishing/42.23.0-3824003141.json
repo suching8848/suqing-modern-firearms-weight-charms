@@ -1,0 +1,16 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3824003141",
+  "version": "1.2.2-rc.1+sq-ground.1.b42.23.0",
+  "workshop_manifest": "3306439812963624131",
+  "content_tree_sha256": "5cdd199e82eb91bb89226ead35797af5e4d40317f2bf99400e2405bd8c2fed59",
+  "mod_versions": {
+    "Codex_PetGunWeightKits_4221": "1.2.2-rc.1+sq-ground.1"
+  },
+  "content_bytes": 5846958,
+  "content_file_count": 44,
+  "verified_at_bjt": "2026-12-15 00:21:18",
+  "published_at_bjt": "2026-12-15 00:18:43",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

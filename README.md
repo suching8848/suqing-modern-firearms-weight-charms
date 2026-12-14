@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3824003141 · 1.2.2-rc.1+sq-ground.1.b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [SHA-256](publishing/42.23.0-3824003141.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。保留原有地面物品兼容修复。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
 
 已发布 1.2.2-rc.1+sq-ground.1。从 Steam 下载的 23 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [核验记录](publishing/verification-20261130.json)
@@ -12,7 +22,6 @@
 
 `1.2.2-rc.1` 是本地候选，适用单人游戏的 B42.21–42.22 分支。保留四个挂件和耗材 ID，沿用旧 Sling 挂件迁移及 Misc 互斥规则。 42.22.2 游戏内验收待完成。下方保留已发布版本说明。
 
-[中文](README.md) · [English](README.en.md)
 
 面向《Project Zomboid》[ModernFirearmsSystem（现代枪械系统）](https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539)的个人减重附加模组。
 

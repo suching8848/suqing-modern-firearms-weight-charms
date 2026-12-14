@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3824003141 · 1.2.2-rc.1+sq-ground.1.b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [SHA-256](publishing/42.23.0-3824003141.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Retains the existing ground-item fix.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 1.2.2-rc.1+sq-ground.1 · 2026-11-30
 
 Public release 1.2.2-rc.1+sq-ground.1. All 23 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824003141) · [Verification](publishing/verification-20261130.json)
@@ -12,7 +22,6 @@ Restores the installed weight charm on a firearm when dropped or reloaded on the
 
 `1.2.2-rc.1` is a local candidate for B42.21–42.22 single-player. Preserves the four charm and material IDs, legacy Sling migration, and Misc-slot exclusivity. In-game testing on 42.22.2 is pending. The release notes below cover the published version.
 
-[中文](README.md) · [English](README.en.md)
 
 A personal weight reduction add-on for [ModernFirearmsSystem (MFS)](https://steamcommunity.com/sharedfiles/filedetails/?id=3633421539) in Project Zomboid.
 

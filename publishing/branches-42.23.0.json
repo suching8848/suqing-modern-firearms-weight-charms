@@ -1,0 +1,91 @@
+{
+  "Codex_PetGunWeightKits_4221": {
+    "folder": "mods/PetGunWeightKits_4221_Local/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "f6f2549de906baa7ab3a471ddd8d0244ecd7fdca458e71e559664bf6b68ec0f8",
+        "bytes": 16597
+      },
+      "mod.info": {
+        "sha256": "618b5d8528e298ce28699096f715aad23e8e610d6e793855102897cb5ccff581",
+        "bytes": 1064
+      },
+      "poster.png": {
+        "sha256": "b574d6e72762a5aa8c61f7ee81138966e9676bd009d2456251402ed8aa52baea",
+        "bytes": 2843837
+      },
+      "media/scripts/CodexPetGunWeightKits.txt": {
+        "sha256": "cf6640c70d0abda07b2182457daf3a1c5c5aba4f5cc3d56941cee5d75874a3ce",
+        "bytes": 3704
+      },
+      "media/textures/Item_CodexPetGunWeightKit.png": {
+        "sha256": "09c3f9a74baa9cfeab32fb0aae5673f0c869c3873fe3f55bd5f787153c36f042",
+        "bytes": 12585
+      },
+      "media/lua/client/Codex_PetGunWeightKits_Client.lua": {
+        "sha256": "fd040b5903b00199daaf3d3d2df07f26a13302c61e1acfbf69df136ab3325cc8",
+        "bytes": 7275
+      },
+      "media/lua/client/Codex_PetGunWeightKits_Tooltip.lua": {
+        "sha256": "132d40309593e74018750e0c5b55efa50a39cab2b1da0edf3f4aa4af09ffa139",
+        "bytes": 6841
+      },
+      "media/lua/shared/Items/Codex_PetGunWeightKits.lua": {
+        "sha256": "1e675b8651620e691c9a2be85fdfd0945231d2541f6e36ffa2321cc58a476948",
+        "bytes": 19953
+      },
+      "media/lua/shared/Translate/CH/ItemName.json": {
+        "sha256": "7c9ad153ab10a4587821a0c0a71bde2674443120d2c0615a69face0223da5c83",
+        "bytes": 441
+      },
+      "media/lua/shared/Translate/CH/Recipes.json": {
+        "sha256": "e5fd33bdaa4408421bb942ea49639c3d79ffdd797b3633e453463f3d6de0c268",
+        "bytes": 181
+      },
+      "media/lua/shared/Translate/CH/Tooltip.json": {
+        "sha256": "cd397e57a547bcf97922642dc8337daeb684bea8b57dbe1b458f5cfcfc6cd2f4",
+        "bytes": 680
+      },
+      "media/lua/shared/Translate/CH/UI.json": {
+        "sha256": "496e1baeb37e6e0cfad3c57f0fc7b58f6523c81afbed6abb62ec3e1e6dc292c7",
+        "bytes": 803
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "7c9ad153ab10a4587821a0c0a71bde2674443120d2c0615a69face0223da5c83",
+        "bytes": 441
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "e5fd33bdaa4408421bb942ea49639c3d79ffdd797b3633e453463f3d6de0c268",
+        "bytes": 181
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "cd397e57a547bcf97922642dc8337daeb684bea8b57dbe1b458f5cfcfc6cd2f4",
+        "bytes": 680
+      },
+      "media/lua/shared/Translate/CN/UI.json": {
+        "sha256": "496e1baeb37e6e0cfad3c57f0fc7b58f6523c81afbed6abb62ec3e1e6dc292c7",
+        "bytes": 803
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "931a730ea671869900dc244b089d1a6ae7b9e8f9a2a622b8b9332513177c38db",
+        "bytes": 447
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "8d1e0c75ccb39f945f6d736904eb375296af9f559b7f017a49ceeb554f0db362",
+        "bytes": 199
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "9310cd53418836b16028ed8988a5a3ef2a1873611e07a95de351f051e5acaeb9",
+        "bytes": 621
+      },
+      "media/lua/shared/Translate/EN/UI.json": {
+        "sha256": "f11c9292c181ed25a5b1f140f6ecff055a9c42dd6f0660d3e54dfa07763ba726",
+        "bytes": 832
+      },
+      "media/lua/server/Items/Codex_PetGunWeightKits_Distributions.lua": {
+        "sha256": "8378b9f867b08261313e6d7fa5e92c4bdee499c34f215d5f4a79df40fc41fbbe",
+        "bytes": 2585
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+name=蘇清的现代枪械减重挂件 | SuQing's Firearm Weight Charms
+namezh=蘇清的现代枪械减重挂件 | SuQing's Firearm Weight Charms
+id=Codex_PetGunWeightKits_4221
+icon=icon.png
+poster=poster.png
+require=ModernFirearmsSystem
+loadModAfter=ModernFirearmsSystem
+modversion=1.2.2-rc.1+sq-ground.1
+author=Local gameplay addition
+description=极大影响真实性与平衡性，请谨慎添加，适合收集囤积玩家。B42.23.0 单人；前置 MFS。轻型最多减重1.5，重型最多5.0且裸枪脚本重量须严格大于5.0；枪体与附件最低0.1；占Misc槽。 Greatly changes realism and balance; use with care. B42.23.0 single-player. Requires MFS. Light: up to 1.5 reduction. Heavy: up to 5.0, bare script weight strictly above 5.0. Gun and attachments retain at least 0.1; occupies Misc. The author reports normal play with this current collection in their own B42.21 single-player save; multiplayer untested. Collection: https://steamcommunity.com/sharedfiles/filedetails/?id=3823981387
+versionMin=42.23.0
+versionMax=42.23.0
